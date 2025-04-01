@@ -1,7 +1,7 @@
 ```
-╭──[ ghostlink : vanarc@void ]────────────────────────────╮
-│  remember: all HUDs are haunted. check your linksets.  │
-╰─────────────────────────────────────────────────────────╯
+╭──[ ghostlink : vanarc@void ]────────────────────────╮
+│  remember: all HUDs are haunted. check your prims.  │
+╰─────────────────────────────────────────────────────╯
 ```
 
 Made with ☠️ by **van_arc**  

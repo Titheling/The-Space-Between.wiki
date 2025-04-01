@@ -46,3 +46,4 @@ ADJCOND,COND#,Time,DataList
 
 ### `BLIGHT`, `SECRETS`, `IDLESEC`  
 Add/remove effects or secrets. Each uses simple data string input.
+

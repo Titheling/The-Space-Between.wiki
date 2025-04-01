@@ -2,8 +2,6 @@
 
 ## 🏠 Core Pages
 - [Home](Home)
-- [Linkset Commands](Linkset-Commands)
-- [Chat Commands](Chat-Commands)
 - [Adding New Commands](Adding-New-Commands)
 
 ## 📡 Communications Commands
