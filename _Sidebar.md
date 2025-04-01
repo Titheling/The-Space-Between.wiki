@@ -14,3 +14,11 @@
 - [Targeting Commands](COMM_Targeting_Commands)
 - [Conflict Commands](COMM_Conflict_Commands)
 - [Server Commands](COMM_Server_Commands)
+
+## 🧾 Linkset Commands
+- [Linkset Index](Linkset_Index)
+- [Character Commands](Linkset_Character_Commands)
+- [Inventory Commands](Linkset_Inventory_Commands)
+- [Menu & Profile Commands](Linkset_Menu_Profile_Commands)
+- [Combat Commands](Linkset_Combat_Commands)
+- [HUD/Server Commands](Linkset_HUD_Server_Commands)
